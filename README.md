@@ -17,6 +17,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0322-coin-change) |
+| [0324-wiggle-sort-ii](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0324-wiggle-sort-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -33,4 +34,20 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0322-coin-change) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0324-wiggle-sort-ii](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0324-wiggle-sort-ii) |
+## Greedy
+|  |
+| ------- |
+| [0324-wiggle-sort-ii](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0324-wiggle-sort-ii) |
+## Sorting
+|  |
+| ------- |
+| [0324-wiggle-sort-ii](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0324-wiggle-sort-ii) |
+## Quickselect
+|  |
+| ------- |
+| [0324-wiggle-sort-ii](https://github.com/AdityaChoubey22/MY-PRACTICE/tree/master/0324-wiggle-sort-ii) |
 <!---LeetCode Topics End-->
